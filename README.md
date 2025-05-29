@@ -30,8 +30,7 @@ I’m currently building my foundation in data analysis and visualization, with 
 |--------------|-------------|
 | **Plagiarism Checker** | Coded on python to scrape the web and see how much of the content is plagiarised . |
 | **Movie Database Exploration** | Wrote SQL queries to explore IMDB-style datasets. |
-| **[Bank management system]** | [A Java Bank Management System simulating deposits, withdrawals, loans, and account handling with sorting, searching, and OOP features.
-] |
+| **[Bank management system]** | [A Java Bank Management System simulating deposits, withdrawals, loans, and account handling with sorting, searching, and OOP features.|
 
 ---
 
