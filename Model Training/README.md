@@ -62,9 +62,15 @@ We used two main notebooks for this project:
 
 ## Tools and Environment
    Jupyter Notebook: For writing and executing Python code during the training process.
+
    Python 3.11
+
    PyTorch: Deep learning framework used for model building and training.
+
    Hugging Face Transformers: For model architecture and tokenizer support.
+
    Datasets library: For dataset loading and handling.
+
    Accelerate and PEFT: For optimizing and fine-tuning large language models.
+   
    bitsandbytes: For memory-efficient training (quantization support).
