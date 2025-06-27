@@ -86,6 +86,3 @@ streamlit run main.py
 
 ---
 
-## ✅ Author
-
-Varun Pendyala
