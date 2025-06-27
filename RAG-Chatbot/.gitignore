@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Virtual Environment
 .venv
 
@@ -8,4 +9,16 @@ chroma_db
 __pycache__
 
 # Environment variables
+=======
+# Virtual Environment
+.venv
+
+# Chroma DB
+chroma_db
+
+# Temporary files
+__pycache__
+
+# Environment variables
+>>>>>>> acce6f7 (Added RAG-Chatbot as a regular directory)
 .env

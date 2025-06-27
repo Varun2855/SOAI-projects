@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 streamlit
 openai
 tiktoken
 chromadb
 markitdown[all]
+=======
+streamlit
+openai
+tiktoken
+chromadb
+markitdown[all]
+>>>>>>> acce6f7 (Added RAG-Chatbot as a regular directory)
