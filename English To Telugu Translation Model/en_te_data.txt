@@ -1,0 +1,201 @@
+Hello, how are you?	హలో, మీరు ఎలా ఉన్నారు?
+I am going to school.	నేను పాఠశాలకు వెళ్తున్నాను.
+This is my book.	ఇది నా పుస్తకం.
+Please help me.	దయచేసి నాకు సహాయం చేయండి.
+Where are you?	మీరు ఎక్కడ ఉన్నారు?
+I like mangoes.	నాకు మామిడిపండ్లు ఇష్టం.
+What is your name?	మీ పేరు ఏమిటి?
+It is raining outside.	బయట వర్షం పడుతోంది.
+Can you speak Telugu?	మీరు తెలుగు మాట్లాడగలరా?
+She is my sister.	ఆమె నా చెల్లెలు.
+He is very intelligent.	అతను చాలా తెలివైనవాడు.
+Close the door.	తలుపు మూసివేయండి.
+Open the window.	కిటికీ తియండి.
+They are my friends.	వాళ్లు నా స్నేహితులు.
+I don’t understand.	నాకు అర్థం కావడం లేదు.
+Let’s go home.	మనము ఇంటికి వెళ్లుదాం.
+Do you need help?	మీకు సహాయం అవసరమా?
+I love reading books.	నాకు పుస్తకాలు చదవడం ఇష్టం.
+The sun is shining.	సూర్యుడు ప్రకాశిస్తున్నాడు.
+This place is beautiful.	ఈ ప్రదేశం అందంగా ఉంది.
+I am feeling sleepy.	నాకు నిద్రగా ఉంది.
+We will meet tomorrow.	మనం రేపు కలుద్దాం.
+Don’t be afraid.	భయపడవద్దు.
+Be careful.	జాగ్రత్తగా ఉండండి.
+She is singing a song.	ఆమె పాట పాడుతోంది.
+Time is precious.	సమయం విలువైనది.
+Turn off the light.	లైట్ ఆఫ్ చేయండి.
+I am eating lunch.	నేను మద్యాహ్న భోజనం చేస్తున్నాను.
+He plays cricket.	అతను క్రికెట్ ఆడతాడు.
+My favorite color is blue.	నాకు ఇష్టమైన రంగు నీలం.
+I will call you later.	నేను మిమ్మల్ని తరువాత ఫోన్ చేస్తాను.
+It’s too hot today.	ఈ రోజు చాలా వేడిగా ఉంది.
+We are learning Telugu.	మేము తెలుగు నేర్చుకుంటున్నాము.
+The bus is late.	బస్సు ఆలస్యంగా వచ్చింది.
+Where is the station?	స్టేషన్ ఎక్కడ ఉంది?
+This bag is heavy.	ఈ బ్యాగ్ బరువుగా ఉంది.
+I lost my phone.	నా ఫోన్ పోయింది.
+Don’t forget this.	ఇది మర్చిపోవద్దు.
+Happy birthday to you!	మీకు జన్మదిన శుభాకాంక్షలు!
+The child is playing.	పిల్లాడు ఆడుతున్నాడు.
+I need some water.	నాకు కొంత నీరు కావాలి.
+Wash your hands.	మీ చేతులు కడుగండి.
+We are going shopping.	మేము షాపింగ్‌కు వెళ్తున్నాము.
+He is sleeping.	అతను నిద్రపోతున్నాడు.
+This is my home.	ఇది నా ఇంటి.
+She went to the park.	ఆమె పార్కుకు వెళ్లింది.
+I like your idea.	మీ ఆలోచన నాకు నచ్చింది.
+Be kind to others.	ఇతరుల పట్ల దయ చూపండి.
+The exam was easy.	పరీక్ష సులభంగా ఉంది.
+The room is clean.	గదిని శుభ్రంగా ఉంచారు.
+He is reading the newspaper.	అతను వార్తాపత్రిక చదువుతున్నాడు.
+Let’s take a break.	ఒక విరామం తీసుకుందాం.
+We will win the game.	మేము ఆట గెలుస్తాము.
+Don’t worry.	ఆందోళన అవసరం లేదు.
+My mother is cooking.	నా తల్లి వంట చేస్తున్నది.
+I am learning fast.	నేను వేగంగా నేర్చుకుంటున్నాను.
+The teacher is explaining.	గురువు వివరిస్తున్నారు.
+Children are playing outside.	పిల్లలు బయట ఆడుతున్నారు.
+I forgot my notebook.	నేను నా నోట్‌బుక్ మర్చిపోయాను.
+The train is coming.	రైలు వస్తోంది.
+He is very tall.	అతను చాలా పొడవుగా ఉన్నాడు.
+I am watching a movie.	నేను సినిమా చూస్తున్నాను.
+Let’s go for a walk.	మనము నడకకు వెళ్దాం.
+I don’t like sweets.	నాకు మిఠాయిలు ఇష్టం లేదు.
+Who is knocking?	ఎవరు తలుపు కొడుతున్నారు?
+Take your umbrella.	మీ ఉంబ్రెలా తీసుకోండి.
+The road is closed.	రోడ్డు మూసివేశారు.
+I will be there soon.	నేను త్వరలో అక్కడ ఉంటాను.
+We are late.	మనం ఆలస్యంగా ఉన్నాము.
+She is drinking water.	ఆమె నీరు తాగుతోంది.
+Please sit down.	దయచేసి కూర్చొండి.
+It is a beautiful morning.	ఇది ఒక అందమైన ఉదయం.
+The cat is sleeping.	పిల్లి నిద్రపోతుంది.
+He is driving fast.	అతను వేగంగా డ్రైవ్ చేస్తున్నాడు.
+This food is delicious.	ఈ ఆహారం రుచిగా ఉంది.
+Why are you crying?	మీరు ఎందుకు ఏడుస్తున్నారు?
+We are family.	మేము కుటుంబం.
+I can do this.	నేను ఇది చేయగలను.
+That’s a good idea.	అది మంచి ఆలోచన.
+I missed the bus.	నేను బస్సు మిస్ చేశాను.
+Don’t be sad.	నిరాశపడవద్దు.
+He helped me a lot.	అతను నాకు చాలా సహాయం చేశాడు.
+You are my best friend.	మీరు నా అత్యంత మంచి స్నేహితుడు.
+Call me later.	తరువాత నన్ను కాల్ చేయండి.
+Your dress is beautiful.	మీ డ్రస్ అందంగా ఉంది.
+Can I ask a question?	నేను ఒక ప్రశ్న అడగవచ్చా?
+We are waiting for you.	మేము మీ కోసం ఎదురుచూస్తున్నాము.
+The sky is blue.	ఆకాశం నీలంగా ఉంది.
+It’s very cold today.	ఈ రోజు చాలా చల్లగా ఉంది.
+My shoes are wet.	నా షూస్ తడిగా ఉన్నాయి.
+He is fixing the car.	అతను కారు రిపేర్ చేస్తున్నాడు.
+The house is empty.	ఇల్లు ఖాళీగా ఉంది.
+Please close the gate.	దయచేసి గేట్ మూసివేయండి.
+Can I sit here?	నేను ఇక్కడ కూర్చోవచ్చా?
+We are traveling tomorrow.	మేము రేపు ప్రయాణిస్తున్నాము.
+The dog is barking.	కుక్క భుం భుం మంటోంది.
+What time is it?	ఇప్పుడు సమయం ఎంత?
+Let’s watch a movie.	ఒక సినిమా చూద్దాం.
+You look tired.	మీరు అలసిపోయినట్లు కనిపిస్తున్నారు.
+Don’t touch that.	దాన్ని తాకవద్దు.
+Bring your ID card.	మీ ఐడి కార్డ్ తీసుకొండి.
+I cleaned my room.	నేను నా గదిని శుభ్రం చేశాను.
+Do you have a pen?	మీ వద్ద పెన్ ఉందా?
+He is my neighbor.	అతను నా పొరుగువాడు.
+She has a beautiful smile.	ఆమెకు అందమైన చిరునవ్వు ఉంది.
+Let’s eat lunch.	మనం మద్యాహ్న భోజనం చేద్దాం.
+Where is my phone?	నా ఫోన్ ఎక్కడ ఉంది?
+He is listening to music.	అతను సంగీతం వింటున్నాడు.
+I will see you tomorrow.	నేను మిమ్మల్ని రేపు చూస్తాను.
+She is watching TV.	ఆమె టీవీ చూస్తోంది.
+We are friends forever.	మనం ఎప్పటికీ స్నేహితులం.
+Don’t open that box.	ఆ బాక్స్‌ను తెరవవద్దు.
+It is getting dark.	ఇది చీకటి అవుతోంది.
+The baby is sleeping.	శిశువు నిద్రపోతుంది.
+Where do you live?	మీరు ఎక్కడ ఉంటారు?
+I want to learn Telugu.	నాకు తెలుగు నేర్చుకోవాలనుంది.
+This movie is interesting.	ఈ సినిమా ఆసక్తికరంగా ఉంది.
+My hand is hurting.	నా చేతి నొప్పిగా ఉంది.
+He works very hard.	అతను చాలా కష్టపడి పని చేస్తాడు.
+I am not feeling well.	నాకు బాగా అనిపించట్లేదు.
+Let’s go together.	మనము కలిసి వెళ్దాం.
+She is my best friend.	ఆమె నా అత్యుత్తమ స్నేహితురాలు.
+The cake is tasty.	కేక్ రుచిగా ఉంది.
+Please wait here.	దయచేసి ఇక్కడ వేచి ఉండండి.
+He is always late.	అతను ఎప్పుడూ ఆలస్యంగా వస్తాడు.
+The car is parked outside.	కారు బయట నిలిపారు.
+I am free now.	ఇప్పుడు నాకు సమయం ఉంది.
+Don’t be shy.	సంకోచించవద్దు.
+Where did you go?	మీరు ఎక్కడికి వెళ్లారు?
+This chair is broken.	ఈ కుర్చీ విరిగిపోయింది.
+Let’s play a game.	ఒక ఆట ఆడదాం.
+We are in the same class.	మనం ఒకే తరగతిలో ఉన్నాము.
+I am writing a letter.	నేను ఒక లేఖ రాస్తున్నాను.
+Can I help you?	నేను మీకు సహాయం చేయవచ్చా?
+She is painting a picture.	ఆమె చిత్రాన్ని వర్ణిస్తోంది.
+He is afraid of dogs.	అతనికి కుక్కలంటే భయం.
+The table is made of wood.	టేబుల్ ముడతకలపతో తయారు చేయబడింది.
+It’s time to go.	పోయే సమయం వచ్చింది.
+This is my pen.	ఇది నా పెన్.
+Don’t make noise.	శబ్దం చేయవద్దు.
+He is very helpful.	అతను చాలా సహాయకుడు.
+Can you hear me?	మీకు నా గాత్రం వినిపిస్తుందా?
+She is very polite.	ఆమె చాలా మర్యాదగా ఉంటుంది.
+We are having dinner.	మనం రాత్రి భోజనం చేస్తున్నాము.
+I forgot the password.	నేను పాస్‌వర్డ్ మర్చిపోయాను.
+The book is on the table.	పుస్తకం టేబుల్‌పై ఉంది.
+He is going to the bank.	అతను బ్యాంక్‌కు వెళ్తున్నాడు.
+The bell rang.	గంట మోగింది.
+Let’s start the class.	తరగతిని ప్రారంభిద్దాం.
+The plant needs water.	ఆ మొక్కకు నీరు అవసరం.
+She likes dancing.	ఆమెకు నాట్యం ఇష్టం.
+He is playing guitar.	అతను గిటార్ ఆడుతున్నాడు.
+Close the window, please.	దయచేసి కిటికీ మూయండి.
+The dog is barking.	కుక్క మొరిగుతోంది.
+I lost my keys.	నేను నా తాళాలు కోల్పోయాను.
+She is singing beautifully.	ఆమె అందంగా పాడుతోంది.
+We are learning together.	మనం కలిసి నేర్చుకుంటున్నాం.
+He runs every morning.	అతను ప్రతి ఉదయం పరుగెత్తుతాడు.
+I can’t find my bag.	నాకు నా బ్యాగ్ కనిపించడం లేదు.
+Please turn off the lights.	దయచేసి లైట్స్ ఆఫ్ చేయండి.
+This soup is hot.	ఈ సూప్ వేడిగా ఉంది.
+She wears glasses.	ఆమె కళ్లద్దాలు ధరిస్తుంది.
+They are watching a movie.	వాళ్లు సినిమా చూస్తున్నారు.
+My computer is not working.	నా కంప్యూటర్ పని చేయడం లేదు.
+Take a deep breath.	ఒక లోతైన శ్వాస తీసుకోండి.
+He studies hard.	అతను గట్టిగా చదువుతాడు.
+The exam was difficult.	పరీక్ష కష్టంగా ఉంది.
+It is raining outside.	బయట వర్షం పడుతోంది.
+She went to the doctor.	ఆమె డాక్టర్‌ వద్దకు వెళ్లింది.
+Don’t forget your homework.	మీ హోంవర్క్ మర్చిపోవద్దు.
+Let’s meet at 5 PM.	మనం సాయంత్రం 5 గంటలకు కలుద్దాం.
+The food smells good.	ఆహారం మంచి వాసన ఇస్తోంది.
+He is fixing the car.	అతను కారు మరమ్మతు చేస్తున్నాడు.
+I cleaned the room.	నేను గదిని శుభ్రం చేశాను.
+Can you open the door?	మీరు తలుపు తెరవగలరా?
+We are waiting for you.	మేము మీ కోసం వేచి ఉన్నాము.
+She is reading a newspaper.	ఆమె వార్తాపత్రిక చదువుతోంది.
+My phone battery is low.	నా ఫోన్ బ్యాటరీ తక్కువగా ఉంది.
+Don’t touch that.	అది తాకవద్దు.
+I have a meeting today.	నాకు ఈ రోజు సమావేశం ఉంది.
+He is swimming in the pool.	అతను స్విమ్మింగ్ పూల్‌లో ఈదుతున్నాడు.
+It’s time to sleep.	పదండి నిద్రపోయే సమయం అయింది.
+She likes flowers.	ఆమెకు పుష్పాలు ఇష్టం.
+We are going on a trip.	మనం ఒక ప్రయాణానికి వెళ్తున్నాం.
+This is very important.	ఇది చాలా ముఖ్యమైనది.
+He drinks coffee every day.	అతను ప్రతి రోజు కాఫీ తాగుతాడు.
+I saw a rainbow.	నేను ఒక ఇంద్రధనస్సు చూశాను.
+Turn left at the signal.	సిగ్నల్ వద్ద ఎడమవైపు తిరగండి.
+The train is late.	రైలు ఆలస్యంగా ఉంది.
+I am learning Telugu.	నేను తెలుగు నేర్చుకుంటున్నాను.
+She is cooking dinner.	ఆమె రాత్రి భోజనం వంట చేస్తోంది.
+They are playing outside.	వాళ్లు బయట ఆడుతున్నారు.
+The baby is crying.	శిశువు ఏడుస్తోంది.
+It’s very cold today.	ఈ రోజు చాలా చల్లగా ఉంది.
+Don’t be afraid.	భయపడవద్దు.
+I made a mistake.	నేను ఒక తప్పు చేసాను.
+She is very kind.	ఆమె చాలా దయాళువు.
+We had a great time.	మేము అద్భుతంగా గడిపాము.
+The book was interesting.	ఆ పుస్తకం ఆసక్తికరంగా ఉంది.
+He is my brother.	అతను నా సోదరుడు.
+Please close the door.	దయచేసి తలుపు మూసండి.

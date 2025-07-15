@@ -1,0 +1,201 @@
+{"input": "Hello, how are you?", "output": "హలో, మీరు ఎలా ఉన్నారు?"}
+{"input": "I am going to school.", "output": "నేను పాఠశాలకు వెళ్తున్నాను."}
+{"input": "This is my book.", "output": "ఇది నా పుస్తకం."}
+{"input": "Please help me.", "output": "దయచేసి నాకు సహాయం చేయండి."}
+{"input": "Where are you?", "output": "మీరు ఎక్కడ ఉన్నారు?"}
+{"input": "I like mangoes.", "output": "నాకు మామిడిపండ్లు ఇష్టం."}
+{"input": "What is your name?", "output": "మీ పేరు ఏమిటి?"}
+{"input": "It is raining outside.", "output": "బయట వర్షం పడుతోంది."}
+{"input": "Can you speak Telugu?", "output": "మీరు తెలుగు మాట్లాడగలరా?"}
+{"input": "She is my sister.", "output": "ఆమె నా చెల్లెలు."}
+{"input": "He is very intelligent.", "output": "అతను చాలా తెలివైనవాడు."}
+{"input": "Close the door.", "output": "తలుపు మూసివేయండి."}
+{"input": "Open the window.", "output": "కిటికీ తియండి."}
+{"input": "They are my friends.", "output": "వాళ్లు నా స్నేహితులు."}
+{"input": "I don’t understand.", "output": "నాకు అర్థం కావడం లేదు."}
+{"input": "Let’s go home.", "output": "మనము ఇంటికి వెళ్లుదాం."}
+{"input": "Do you need help?", "output": "మీకు సహాయం అవసరమా?"}
+{"input": "I love reading books.", "output": "నాకు పుస్తకాలు చదవడం ఇష్టం."}
+{"input": "The sun is shining.", "output": "సూర్యుడు ప్రకాశిస్తున్నాడు."}
+{"input": "This place is beautiful.", "output": "ఈ ప్రదేశం అందంగా ఉంది."}
+{"input": "I am feeling sleepy.", "output": "నాకు నిద్రగా ఉంది."}
+{"input": "We will meet tomorrow.", "output": "మనం రేపు కలుద్దాం."}
+{"input": "Don’t be afraid.", "output": "భయపడవద్దు."}
+{"input": "Be careful.", "output": "జాగ్రత్తగా ఉండండి."}
+{"input": "She is singing a song.", "output": "ఆమె పాట పాడుతోంది."}
+{"input": "Time is precious.", "output": "సమయం విలువైనది."}
+{"input": "Turn off the light.", "output": "లైట్ ఆఫ్ చేయండి."}
+{"input": "I am eating lunch.", "output": "నేను మద్యాహ్న భోజనం చేస్తున్నాను."}
+{"input": "He plays cricket.", "output": "అతను క్రికెట్ ఆడతాడు."}
+{"input": "My favorite color is blue.", "output": "నాకు ఇష్టమైన రంగు నీలం."}
+{"input": "I will call you later.", "output": "నేను మిమ్మల్ని తరువాత ఫోన్ చేస్తాను."}
+{"input": "It’s too hot today.", "output": "ఈ రోజు చాలా వేడిగా ఉంది."}
+{"input": "We are learning Telugu.", "output": "మేము తెలుగు నేర్చుకుంటున్నాము."}
+{"input": "The bus is late.", "output": "బస్సు ఆలస్యంగా వచ్చింది."}
+{"input": "Where is the station?", "output": "స్టేషన్ ఎక్కడ ఉంది?"}
+{"input": "This bag is heavy.", "output": "ఈ బ్యాగ్ బరువుగా ఉంది."}
+{"input": "I lost my phone.", "output": "నా ఫోన్ పోయింది."}
+{"input": "Don’t forget this.", "output": "ఇది మర్చిపోవద్దు."}
+{"input": "Happy birthday to you!", "output": "మీకు జన్మదిన శుభాకాంక్షలు!"}
+{"input": "The child is playing.", "output": "పిల్లాడు ఆడుతున్నాడు."}
+{"input": "I need some water.", "output": "నాకు కొంత నీరు కావాలి."}
+{"input": "Wash your hands.", "output": "మీ చేతులు కడుగండి."}
+{"input": "We are going shopping.", "output": "మేము షాపింగ్‌కు వెళ్తున్నాము."}
+{"input": "He is sleeping.", "output": "అతను నిద్రపోతున్నాడు."}
+{"input": "This is my home.", "output": "ఇది నా ఇంటి."}
+{"input": "She went to the park.", "output": "ఆమె పార్కుకు వెళ్లింది."}
+{"input": "I like your idea.", "output": "మీ ఆలోచన నాకు నచ్చింది."}
+{"input": "Be kind to others.", "output": "ఇతరుల పట్ల దయ చూపండి."}
+{"input": "The exam was easy.", "output": "పరీక్ష సులభంగా ఉంది."}
+{"input": "The room is clean.", "output": "గదిని శుభ్రంగా ఉంచారు."}
+{"input": "He is reading the newspaper.", "output": "అతను వార్తాపత్రిక చదువుతున్నాడు."}
+{"input": "Let’s take a break.", "output": "ఒక విరామం తీసుకుందాం."}
+{"input": "We will win the game.", "output": "మేము ఆట గెలుస్తాము."}
+{"input": "Don’t worry.", "output": "ఆందోళన అవసరం లేదు."}
+{"input": "My mother is cooking.", "output": "నా తల్లి వంట చేస్తున్నది."}
+{"input": "I am learning fast.", "output": "నేను వేగంగా నేర్చుకుంటున్నాను."}
+{"input": "The teacher is explaining.", "output": "గురువు వివరిస్తున్నారు."}
+{"input": "Children are playing outside.", "output": "పిల్లలు బయట ఆడుతున్నారు."}
+{"input": "I forgot my notebook.", "output": "నేను నా నోట్‌బుక్ మర్చిపోయాను."}
+{"input": "The train is coming.", "output": "రైలు వస్తోంది."}
+{"input": "He is very tall.", "output": "అతను చాలా పొడవుగా ఉన్నాడు."}
+{"input": "I am watching a movie.", "output": "నేను సినిమా చూస్తున్నాను."}
+{"input": "Let’s go for a walk.", "output": "మనము నడకకు వెళ్దాం."}
+{"input": "I don’t like sweets.", "output": "నాకు మిఠాయిలు ఇష్టం లేదు."}
+{"input": "Who is knocking?", "output": "ఎవరు తలుపు కొడుతున్నారు?"}
+{"input": "Take your umbrella.", "output": "మీ ఉంబ్రెలా తీసుకోండి."}
+{"input": "The road is closed.", "output": "రోడ్డు మూసివేశారు."}
+{"input": "I will be there soon.", "output": "నేను త్వరలో అక్కడ ఉంటాను."}
+{"input": "We are late.", "output": "మనం ఆలస్యంగా ఉన్నాము."}
+{"input": "She is drinking water.", "output": "ఆమె నీరు తాగుతోంది."}
+{"input": "Please sit down.", "output": "దయచేసి కూర్చొండి."}
+{"input": "It is a beautiful morning.", "output": "ఇది ఒక అందమైన ఉదయం."}
+{"input": "The cat is sleeping.", "output": "పిల్లి నిద్రపోతుంది."}
+{"input": "He is driving fast.", "output": "అతను వేగంగా డ్రైవ్ చేస్తున్నాడు."}
+{"input": "This food is delicious.", "output": "ఈ ఆహారం రుచిగా ఉంది."}
+{"input": "Why are you crying?", "output": "మీరు ఎందుకు ఏడుస్తున్నారు?"}
+{"input": "We are family.", "output": "మేము కుటుంబం."}
+{"input": "I can do this.", "output": "నేను ఇది చేయగలను."}
+{"input": "That’s a good idea.", "output": "అది మంచి ఆలోచన."}
+{"input": "I missed the bus.", "output": "నేను బస్సు మిస్ చేశాను."}
+{"input": "Don’t be sad.", "output": "నిరాశపడవద్దు."}
+{"input": "He helped me a lot.", "output": "అతను నాకు చాలా సహాయం చేశాడు."}
+{"input": "You are my best friend.", "output": "మీరు నా అత్యంత మంచి స్నేహితుడు."}
+{"input": "Call me later.", "output": "తరువాత నన్ను కాల్ చేయండి."}
+{"input": "Your dress is beautiful.", "output": "మీ డ్రస్ అందంగా ఉంది."}
+{"input": "Can I ask a question?", "output": "నేను ఒక ప్రశ్న అడగవచ్చా?"}
+{"input": "We are waiting for you.", "output": "మేము మీ కోసం ఎదురుచూస్తున్నాము."}
+{"input": "The sky is blue.", "output": "ఆకాశం నీలంగా ఉంది."}
+{"input": "It’s very cold today.", "output": "ఈ రోజు చాలా చల్లగా ఉంది."}
+{"input": "My shoes are wet.", "output": "నా షూస్ తడిగా ఉన్నాయి."}
+{"input": "He is fixing the car.", "output": "అతను కారు రిపేర్ చేస్తున్నాడు."}
+{"input": "The house is empty.", "output": "ఇల్లు ఖాళీగా ఉంది."}
+{"input": "Please close the gate.", "output": "దయచేసి గేట్ మూసివేయండి."}
+{"input": "Can I sit here?", "output": "నేను ఇక్కడ కూర్చోవచ్చా?"}
+{"input": "We are traveling tomorrow.", "output": "మేము రేపు ప్రయాణిస్తున్నాము."}
+{"input": "The dog is barking.", "output": "కుక్క భుం భుం మంటోంది."}
+{"input": "What time is it?", "output": "ఇప్పుడు సమయం ఎంత?"}
+{"input": "Let’s watch a movie.", "output": "ఒక సినిమా చూద్దాం."}
+{"input": "You look tired.", "output": "మీరు అలసిపోయినట్లు కనిపిస్తున్నారు."}
+{"input": "Don’t touch that.", "output": "దాన్ని తాకవద్దు."}
+{"input": "Bring your ID card.", "output": "మీ ఐడి కార్డ్ తీసుకొండి."}
+{"input": "I cleaned my room.", "output": "నేను నా గదిని శుభ్రం చేశాను."}
+{"input": "Do you have a pen?", "output": "మీ వద్ద పెన్ ఉందా?"}
+{"input": "He is my neighbor.", "output": "అతను నా పొరుగువాడు."}
+{"input": "She has a beautiful smile.", "output": "ఆమెకు అందమైన చిరునవ్వు ఉంది."}
+{"input": "Let’s eat lunch.", "output": "మనం మద్యాహ్న భోజనం చేద్దాం."}
+{"input": "Where is my phone?", "output": "నా ఫోన్ ఎక్కడ ఉంది?"}
+{"input": "He is listening to music.", "output": "అతను సంగీతం వింటున్నాడు."}
+{"input": "I will see you tomorrow.", "output": "నేను మిమ్మల్ని రేపు చూస్తాను."}
+{"input": "She is watching TV.", "output": "ఆమె టీవీ చూస్తోంది."}
+{"input": "We are friends forever.", "output": "మనం ఎప్పటికీ స్నేహితులం."}
+{"input": "Don’t open that box.", "output": "ఆ బాక్స్‌ను తెరవవద్దు."}
+{"input": "It is getting dark.", "output": "ఇది చీకటి అవుతోంది."}
+{"input": "The baby is sleeping.", "output": "శిశువు నిద్రపోతుంది."}
+{"input": "Where do you live?", "output": "మీరు ఎక్కడ ఉంటారు?"}
+{"input": "I want to learn Telugu.", "output": "నాకు తెలుగు నేర్చుకోవాలనుంది."}
+{"input": "This movie is interesting.", "output": "ఈ సినిమా ఆసక్తికరంగా ఉంది."}
+{"input": "My hand is hurting.", "output": "నా చేతి నొప్పిగా ఉంది."}
+{"input": "He works very hard.", "output": "అతను చాలా కష్టపడి పని చేస్తాడు."}
+{"input": "I am not feeling well.", "output": "నాకు బాగా అనిపించట్లేదు."}
+{"input": "Let’s go together.", "output": "మనము కలిసి వెళ్దాం."}
+{"input": "She is my best friend.", "output": "ఆమె నా అత్యుత్తమ స్నేహితురాలు."}
+{"input": "The cake is tasty.", "output": "కేక్ రుచిగా ఉంది."}
+{"input": "Please wait here.", "output": "దయచేసి ఇక్కడ వేచి ఉండండి."}
+{"input": "He is always late.", "output": "అతను ఎప్పుడూ ఆలస్యంగా వస్తాడు."}
+{"input": "The car is parked outside.", "output": "కారు బయట నిలిపారు."}
+{"input": "I am free now.", "output": "ఇప్పుడు నాకు సమయం ఉంది."}
+{"input": "Don’t be shy.", "output": "సంకోచించవద్దు."}
+{"input": "Where did you go?", "output": "మీరు ఎక్కడికి వెళ్లారు?"}
+{"input": "This chair is broken.", "output": "ఈ కుర్చీ విరిగిపోయింది."}
+{"input": "Let’s play a game.", "output": "ఒక ఆట ఆడదాం."}
+{"input": "We are in the same class.", "output": "మనం ఒకే తరగతిలో ఉన్నాము."}
+{"input": "I am writing a letter.", "output": "నేను ఒక లేఖ రాస్తున్నాను."}
+{"input": "Can I help you?", "output": "నేను మీకు సహాయం చేయవచ్చా?"}
+{"input": "She is painting a picture.", "output": "ఆమె చిత్రాన్ని వర్ణిస్తోంది."}
+{"input": "He is afraid of dogs.", "output": "అతనికి కుక్కలంటే భయం."}
+{"input": "The table is made of wood.", "output": "టేబుల్ ముడతకలపతో తయారు చేయబడింది."}
+{"input": "It’s time to go.", "output": "పోయే సమయం వచ్చింది."}
+{"input": "This is my pen.", "output": "ఇది నా పెన్."}
+{"input": "Don’t make noise.", "output": "శబ్దం చేయవద్దు."}
+{"input": "He is very helpful.", "output": "అతను చాలా సహాయకుడు."}
+{"input": "Can you hear me?", "output": "మీకు నా గాత్రం వినిపిస్తుందా?"}
+{"input": "She is very polite.", "output": "ఆమె చాలా మర్యాదగా ఉంటుంది."}
+{"input": "We are having dinner.", "output": "మనం రాత్రి భోజనం చేస్తున్నాము."}
+{"input": "I forgot the password.", "output": "నేను పాస్‌వర్డ్ మర్చిపోయాను."}
+{"input": "The book is on the table.", "output": "పుస్తకం టేబుల్‌పై ఉంది."}
+{"input": "He is going to the bank.", "output": "అతను బ్యాంక్‌కు వెళ్తున్నాడు."}
+{"input": "The bell rang.", "output": "గంట మోగింది."}
+{"input": "Let’s start the class.", "output": "తరగతిని ప్రారంభిద్దాం."}
+{"input": "The plant needs water.", "output": "ఆ మొక్కకు నీరు అవసరం."}
+{"input": "She likes dancing.", "output": "ఆమెకు నాట్యం ఇష్టం."}
+{"input": "He is playing guitar.", "output": "అతను గిటార్ ఆడుతున్నాడు."}
+{"input": "Close the window, please.", "output": "దయచేసి కిటికీ మూయండి."}
+{"input": "The dog is barking.", "output": "కుక్క మొరిగుతోంది."}
+{"input": "I lost my keys.", "output": "నేను నా తాళాలు కోల్పోయాను."}
+{"input": "She is singing beautifully.", "output": "ఆమె అందంగా పాడుతోంది."}
+{"input": "We are learning together.", "output": "మనం కలిసి నేర్చుకుంటున్నాం."}
+{"input": "He runs every morning.", "output": "అతను ప్రతి ఉదయం పరుగెత్తుతాడు."}
+{"input": "I can’t find my bag.", "output": "నాకు నా బ్యాగ్ కనిపించడం లేదు."}
+{"input": "Please turn off the lights.", "output": "దయచేసి లైట్స్ ఆఫ్ చేయండి."}
+{"input": "This soup is hot.", "output": "ఈ సూప్ వేడిగా ఉంది."}
+{"input": "She wears glasses.", "output": "ఆమె కళ్లద్దాలు ధరిస్తుంది."}
+{"input": "They are watching a movie.", "output": "వాళ్లు సినిమా చూస్తున్నారు."}
+{"input": "My computer is not working.", "output": "నా కంప్యూటర్ పని చేయడం లేదు."}
+{"input": "Take a deep breath.", "output": "ఒక లోతైన శ్వాస తీసుకోండి."}
+{"input": "He studies hard.", "output": "అతను గట్టిగా చదువుతాడు."}
+{"input": "The exam was difficult.", "output": "పరీక్ష కష్టంగా ఉంది."}
+{"input": "It is raining outside.", "output": "బయట వర్షం పడుతోంది."}
+{"input": "She went to the doctor.", "output": "ఆమె డాక్టర్‌ వద్దకు వెళ్లింది."}
+{"input": "Don’t forget your homework.", "output": "మీ హోంవర్క్ మర్చిపోవద్దు."}
+{"input": "Let’s meet at 5 PM.", "output": "మనం సాయంత్రం 5 గంటలకు కలుద్దాం."}
+{"input": "The food smells good.", "output": "ఆహారం మంచి వాసన ఇస్తోంది."}
+{"input": "He is fixing the car.", "output": "అతను కారు మరమ్మతు చేస్తున్నాడు."}
+{"input": "I cleaned the room.", "output": "నేను గదిని శుభ్రం చేశాను."}
+{"input": "Can you open the door?", "output": "మీరు తలుపు తెరవగలరా?"}
+{"input": "We are waiting for you.", "output": "మేము మీ కోసం వేచి ఉన్నాము."}
+{"input": "She is reading a newspaper.", "output": "ఆమె వార్తాపత్రిక చదువుతోంది."}
+{"input": "My phone battery is low.", "output": "నా ఫోన్ బ్యాటరీ తక్కువగా ఉంది."}
+{"input": "Don’t touch that.", "output": "అది తాకవద్దు."}
+{"input": "I have a meeting today.", "output": "నాకు ఈ రోజు సమావేశం ఉంది."}
+{"input": "He is swimming in the pool.", "output": "అతను స్విమ్మింగ్ పూల్‌లో ఈదుతున్నాడు."}
+{"input": "It’s time to sleep.", "output": "పదండి నిద్రపోయే సమయం అయింది."}
+{"input": "She likes flowers.", "output": "ఆమెకు పుష్పాలు ఇష్టం."}
+{"input": "We are going on a trip.", "output": "మనం ఒక ప్రయాణానికి వెళ్తున్నాం."}
+{"input": "This is very important.", "output": "ఇది చాలా ముఖ్యమైనది."}
+{"input": "He drinks coffee every day.", "output": "అతను ప్రతి రోజు కాఫీ తాగుతాడు."}
+{"input": "I saw a rainbow.", "output": "నేను ఒక ఇంద్రధనస్సు చూశాను."}
+{"input": "Turn left at the signal.", "output": "సిగ్నల్ వద్ద ఎడమవైపు తిరగండి."}
+{"input": "The train is late.", "output": "రైలు ఆలస్యంగా ఉంది."}
+{"input": "I am learning Telugu.", "output": "నేను తెలుగు నేర్చుకుంటున్నాను."}
+{"input": "She is cooking dinner.", "output": "ఆమె రాత్రి భోజనం వంట చేస్తోంది."}
+{"input": "They are playing outside.", "output": "వాళ్లు బయట ఆడుతున్నారు."}
+{"input": "The baby is crying.", "output": "శిశువు ఏడుస్తోంది."}
+{"input": "It’s very cold today.", "output": "ఈ రోజు చాలా చల్లగా ఉంది."}
+{"input": "Don’t be afraid.", "output": "భయపడవద్దు."}
+{"input": "I made a mistake.", "output": "నేను ఒక తప్పు చేసాను."}
+{"input": "She is very kind.", "output": "ఆమె చాలా దయాళువు."}
+{"input": "We had a great time.", "output": "మేము అద్భుతంగా గడిపాము."}
+{"input": "The book was interesting.", "output": "ఆ పుస్తకం ఆసక్తికరంగా ఉంది."}
+{"input": "He is my brother.", "output": "అతను నా సోదరుడు."}
+{"input": "Please close the door.", "output": "దయచేసి తలుపు మూసండి."}
