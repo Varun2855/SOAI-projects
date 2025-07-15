@@ -6,10 +6,6 @@ Here’s a sample `README.md` for your **English to Telugu Translation Model** b
 
 This project builds a simple **Neural Machine Translation (NMT)** model using the **Transformer architecture** to translate English sentences into Telugu. It demonstrates preprocessing, tokenization, training, and inference using a small dataset.
 
-### 📂 Project Structure
-
-* `translator.ipynb` — Main Jupyter Notebook containing the full pipeline from data loading to translation output.
-
 ### 🔧 Features
 
 * English–Telugu translation using a Transformer model.
